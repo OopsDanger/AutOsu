@@ -21,7 +21,7 @@
 ## 3. 版本与文档
 
 - 版本号在 `src/Autosu.Desktop/Properties/AssemblyInfo.cs`（Version / FileVersion / InformationalVersion / BuildId）。
-- 同步三处：`使用说明.txt` 首行、`README-PUBLIC.md` 的版本、`更新日志.txt` 顶部（更新日志不进包）。
+- 同步三处：`使用说明.txt` 首行、`README.md`（仓库首页，同时作为包内 README）、`更新日志.txt` 顶部（更新日志不进包）。
 
 ## 4. 打包（照抄）
 
