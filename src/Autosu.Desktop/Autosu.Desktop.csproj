@@ -1,0 +1,26 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <AssemblyName>Autosu</AssemblyName>
+    <RootNamespace>Autosu.Desktop</RootNamespace>
+    <ApplicationIcon>assets\autosu.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <NoWarn>$(NoWarn);CS0108;CS0114;CS0162;CS0168;CS0219;CS0414;CS0649;CS1591;CS8981;CS8600;CS8602;CS8604</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Remove="autosu.g.resources" />
+    <None Remove="assets\autosu.ico" />
+    <EmbeddedResource Include="autosu.g.resources" LogicalName="autosu.g.resources" />
+    <EmbeddedResource Include="assets\autosu.ico" LogicalName="assets/autosu.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Autosu.Core\Autosu.Core.csproj" />
+  </ItemGroup>
+</Project>

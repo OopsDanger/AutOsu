@@ -1,0 +1,41 @@
+# 构建产物
+bin/
+obj/
+publish/
+dist/
+*.user
+*.suo
+*.userprefs
+
+# 本地状态与日志
+logs/
+*.log
+fault-*.json
+session-*.log
+
+# 密钥与签名（发布签名已在 2.0.30 取消，私钥永远不要进仓库）
+.keys/
+*.pem
+*.pfx
+*.sig.json
+
+# 打包与校验产物
+*.zip
+*.sha256
+
+# 读取器与 indexer 二进制不入库（GPL 及无源码），用 tools/fetch-tosu.ps1 获取，
+# 但本地目录保留，这样从源码打包可以直接复用：
+#   vendor/tosu/tosu.exe  ≈97MB
+#   vendor/tosu/SOURCE.zip（GPL 要求的对应源码，分发时必须随包提供）
+#   indexer/*.dll         预编译，源码待补
+vendor/tosu/*.exe
+vendor/tosu/*.zip
+indexer/*.dll
+
+# 编辑器 / 系统
+.vs/
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+*.tmp

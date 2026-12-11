@@ -1,0 +1,14 @@
+# 统一换行，避免 Windows 上出现大量 CRLF 噪音
+* text=auto eol=lf
+
+# 二进制
+*.png binary
+*.ico binary
+*.baml binary
+*.resources binary
+*.dll binary
+*.exe binary
+*.zip binary
+
+# 不应参与 diff 的生成物
+*.g.resources binary

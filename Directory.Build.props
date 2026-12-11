@@ -1,0 +1,20 @@
+<Project>
+  <PropertyGroup>
+    <!-- Reconstructed tree: decompiled IL keeps its annotations but not the original
+         warning hygiene, so warnings must not fail the build here. -->
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <Company>危险人物</Company>
+    <Copyright>© 2026 危险人物 · AutOsu 官方发行版，禁止未经授权分发</Copyright>
+  </PropertyGroup>
+  <ItemGroup>
+    <AssemblyMetadata Include="Author" Value="危险人物" />
+    <AssemblyMetadata Include="Publisher" Value="危险人物" />
+    <AssemblyMetadata Include="DistributionPolicy" Value="禁止未经授权分发" />
+    <AssemblyMetadata Include="BuildId" Value="$(BuildId)" Condition="'$(BuildId)' != ''" />
+  </ItemGroup>
+</Project>
