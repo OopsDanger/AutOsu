@@ -76,8 +76,8 @@
    能改样式（改 BAML 或用工具重建），但可读性差；长期应在公开前重建 `.xaml`。
 
 4. **版权标语自相矛盾**
-   `ReleaseIdentity.Copyright` 目前是 `© 2026 危险人物 · 禁止未经授权分发`，
-   开源后应改成 `© 2026 危险人物 · Apache-2.0`（或 MIT）。这需要出一次 2.0.36。
+   **已完成（2.0.36）**：`ReleaseIdentity.Copyright`、`Directory.Build.props` 的 `Copyright` 与
+   `DistributionPolicy` 已全部改为 `© 2026 危险人物 · Apache-2.0`。
 
 5. **协议声明写清**
    仓库根有 `APACHE-2.0.txt`（本项目），但 `vendor/tosu` 是 GPL-3.0。

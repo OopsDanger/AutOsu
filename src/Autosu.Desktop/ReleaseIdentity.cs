@@ -9,7 +9,7 @@ internal static class ReleaseIdentity
 {
 	internal const string Author = "危险人物";
 
-	internal const string Copyright = "© 2026 危险人物 · 禁止未经授权分发";
+	internal const string Copyright = "© 2026 危险人物 · Apache-2.0";
 
 	internal const string SignatureFileName = "Autosu.exe.sig.json";
 
