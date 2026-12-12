@@ -3,7 +3,7 @@
 给 osu!standard 用的自动游玩工具（Windows 10/11 x64，C# / .NET 8 / WPF）。
 队列播放：可以全自动，也可以只接管一半——**只移动**或**只按键**。
 
-![版本](https://img.shields.io/badge/版本-2.0.36-4a9fd8) ![平台](https://img.shields.io/badge/平台-Windows%20x64-4a9fd8)
+![版本](https://img.shields.io/badge/版本-2.0.37-4a9fd8) ![平台](https://img.shields.io/badge/平台-Windows%20x64-4a9fd8)
 
 ## 下载即用
 

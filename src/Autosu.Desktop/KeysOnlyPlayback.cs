@@ -19,6 +19,7 @@ internal static class KeysOnlyPlayback
 		OwnedKeyPulse pulse = new OwnedKeyPulse(auxiliary, 32);
 		registerPulse?.Invoke(pulse);
 		bool resume = true;
+		double? firstTickSong = null;
 		bool nfHealthObserved = false;
 		bool tailReported = false;
 		double? previousWall = null;
@@ -138,6 +139,22 @@ internal static class KeysOnlyPlayback
 					{
 						controller.Resume(estimated);
 						resume = false;
+					}
+					if (!firstTickSong.HasValue)
+					{
+						// 诊断用：首帧比第一个音符早/晚多少。晚 30ms 就会掉 300，晚 60ms 就出 Miss，
+						// 晚 150ms 会被判过期——所以这个差值决定"很靠前的首音符"能不能打到。
+						firstTickSong = estimated;
+						double leadIn = estimated - map.Objects[0].Start;
+						AppLog.Info("keys-only-startup", (leadIn >= 0.0) ? ("首帧晚于首音符 " + leadIn.ToString("F0") + "ms") : ("首帧早于首音符 " + (0.0 - leadIn).ToString("F0") + "ms"), new
+						{
+							FirstObjectStart = map.Objects[0].Start,
+							FirstTickSong = estimated,
+							DeltaMs = leadIn,
+							Phase = clockDecision.Phase.ToString(),
+							SampleAgeMs = passiveFrame.SampleAge,
+							AdvanceAgeMs = passiveFrame.AdvanceAge
+						});
 					}
 					KeyUpdate keyUpdate = controller.Update(estimated, cursor, session.UserHeldMask(), ((object)plan.Accuracy == null) ? null : KeysOnlyJudgements.From(clock.Context));
 					foreach (SkippedKey item3 in keyUpdate.Skipped)

@@ -15,5 +15,5 @@ using System.Runtime.Versioning;
 [assembly: AssemblyMetadata("Author", "危险人物")]
 [assembly: AssemblyMetadata("Publisher", "危险人物")]
 [assembly: AssemblyMetadata("DistributionPolicy", "Apache-2.0")]
-[assembly: AssemblyMetadata("BuildId", "AutOsu-v2.0.36-win-x64")]
+[assembly: AssemblyMetadata("BuildId", "AutOsu-v2.0.37-win-x64")]
 [assembly: AssemblyVersion("1.0.0.0")]
